@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:30:54.261Z",
+  "generated_at": "2026-11-30T18:39:28.527Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -351,6 +351,19 @@
       "last_pushed_at": "2026-11-30T18:30:53.728Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:109": {
+      "kind": "problem",
+      "id": "109",
+      "title": "Implement Layer Normalization for Sequence Data",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/109",
+      "path": "problems/0109-implement-layer-normalization-for-sequence-data",
+      "first_solved_at": "2026-11-30T18:39:27.982Z",
+      "last_pushed_at": "2026-11-30T18:39:27.982Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }

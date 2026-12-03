@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:00:20.573Z",
+  "generated_at": "2026-12-03T14:31:21.414Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -377,6 +377,19 @@
       "last_pushed_at": "2026-12-02T15:00:17.480Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:1070": {
+      "kind": "problem",
+      "id": "1070",
+      "title": "Greedy Autoregressive Text Generation",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1070",
+      "path": "problems/1070-greedy-autoregressive-text-generation",
+      "first_solved_at": "2026-12-03T14:31:16.960Z",
+      "last_pushed_at": "2026-12-03T14:31:16.960Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }

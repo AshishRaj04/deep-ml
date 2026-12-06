@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:48:12.388Z",
+  "generated_at": "2026-12-06T16:16:32.137Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -416,6 +416,19 @@
       "last_pushed_at": "2026-12-05T16:48:09.065Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:201": {
+      "kind": "problem",
+      "id": "201",
+      "title": "QR Decomposition",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/201",
+      "path": "problems/0201-qr-decomposition",
+      "first_solved_at": "2026-12-06T16:16:31.612Z",
+      "last_pushed_at": "2026-12-06T16:16:31.612Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
